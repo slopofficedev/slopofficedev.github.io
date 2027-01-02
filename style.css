@@ -66,3 +66,5 @@ p, li { text-wrap: pretty; }
 
 footer { padding: 1.5rem 0; background: var(--navy); color: var(--cream); font-size: 0.95rem; }
 footer p { max-width: 46rem; margin: 0; }
+footer p + p { margin-top: 0.75rem; }
+footer a { color: inherit; }
